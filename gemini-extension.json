@@ -1,0 +1,9 @@
+{
+  "name": "insignall",
+  "version": "0.2.0",
+  "description": "Use any computer that runs Insignall: terminal, files and system status.",
+  "mcpServers": {
+    "insignall": { "httpUrl": "https://mcp.insignall.com/mcp" }
+  },
+  "contextFileName": "GEMINI.md"
+}

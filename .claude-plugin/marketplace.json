@@ -1,0 +1,21 @@
+{
+  "name": "insignall",
+  "description": "The Insignall plugin: an AI agent uses a computer that runs Insignall, with the owner's permission.",
+  "owner": {
+    "name": "Insignall",
+    "url": "https://insignall.com"
+  },
+  "plugins": [
+    {
+      "name": "insignall",
+      "source": "./",
+      "description": "Use any computer that runs Insignall: terminal, files and system status.",
+      "category": "productivity",
+      "tags": [
+        "remote",
+        "computer",
+        "support"
+      ]
+    }
+  ]
+}
