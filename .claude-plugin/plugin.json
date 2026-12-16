@@ -5,7 +5,7 @@
   "description": "Use any computer that runs Insignall: terminal, files and system status. The person at the computer gives the 9-digit number and password, and allows each session.",
   "author": { "name": "Insignall", "url": "https://insignall.com" },
   "homepage": "https://insignall.com",
-  "repository": "https://github.com/insignall/insignall-plugins",
+  "repository": "https://github.com/c3con/insignall-plugins",
   "license": "MIT",
   "keywords": ["remote", "computer", "terminal", "files", "support", "mcp"],
   "documentationUrl": "https://insignall.com/docs/mcp",

@@ -11,7 +11,7 @@ This repository connects your agent to the hosted Insignall MCP server, `https:/
 ## Claude Code
 
 ```
-claude plugin marketplace add insignall/insignall-plugins
+claude plugin marketplace add c3con/insignall-plugins
 claude plugin install insignall@insignall
 ```
 
@@ -24,7 +24,7 @@ claude mcp add --transport http insignall https://mcp.insignall.com/mcp
 ## Gemini CLI
 
 ```
-gemini extensions install https://github.com/insignall/insignall-plugins
+gemini extensions install https://github.com/c3con/insignall-plugins
 ```
 
 Then run `/mcp auth insignall`.
