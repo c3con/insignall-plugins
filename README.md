@@ -5,29 +5,13 @@ and check disk, memory and CPU. The person at that computer opens the Insignall 
 9-digit number and the password shown in its window, and allows each session. They see every action
 in the Insignall log and can stop it at any time.
 
-This repository connects your agent to the hosted Insignall MCP server, `https://mcp.insignall.com/mcp`
-(Streamable HTTP, OAuth 2.1). Nothing runs on your machine: you sign in once with your e-mail.
+This plugin connects your agent to the hosted Insignall MCP server. Nothing runs on your machine:
+you sign in once with your e-mail.
 
-## Claude Code
+## Set up
 
-```
-claude plugin marketplace add cecon/insignall-plugins
-claude plugin install insignall@insignall
-```
-
-Then run `/mcp`, choose `insignall` and sign in. Or, without the plugin:
-
-```
-claude mcp add --transport http insignall https://mcp.insignall.com/mcp
-```
-
-## Gemini CLI
-
-```
-gemini extensions install https://github.com/cecon/insignall-plugins
-```
-
-Then run `/mcp auth insignall`.
+Add the Insignall plugin from the plugin directory of your agent, then sign in to Insignall when your
+agent asks. The [Insignall guide](https://insignall.com/docs/mcp) shows each step.
 
 ## Try it
 
@@ -51,10 +35,10 @@ Then run `/mcp auth insignall`.
 
 ## Links
 
-- Guide: https://insignall.com/docs/mcp
-- Privacy: https://insignall.com/privacy
-- Terms: https://insignall.com/terms
-- Support: support@insignall.com
+- [Guide](https://insignall.com/docs/mcp)
+- [Privacy](https://insignall.com/privacy)
+- [Terms](https://insignall.com/terms)
+- [Support](mailto:support@insignall.com)
 
 The files in this repository are under the MIT license. The Insignall service has its own
 [terms](https://insignall.com/terms).

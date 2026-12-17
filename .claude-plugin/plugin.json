@@ -1,7 +1,7 @@
 {
   "name": "insignall",
   "displayName": "Insignall",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Use any computer that runs Insignall: terminal, files and system status. The person at the computer gives the 9-digit number and password, and allows each session.",
   "author": { "name": "Insignall", "url": "https://insignall.com" },
   "homepage": "https://insignall.com",
@@ -12,5 +12,7 @@
   "supportUrl": "mailto:support@insignall.com",
   "privacyPolicyUrl": "https://insignall.com/privacy",
   "termsOfServiceUrl": "https://insignall.com/terms",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": {
+    "insignall": { "type": "http", "url": "https://mcp.insignall.com/mcp" }
+  }
 }

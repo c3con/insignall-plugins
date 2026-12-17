@@ -7,4 +7,4 @@ Insignall lets you use a computer that runs the Insignall app: its terminal, its
 3. Use `insignall_run`, `insignall_read_file`, `insignall_write_file`, `insignall_list_files` and `insignall_measures`.
 
 The person at the computer sees every call in the Insignall log and can stop the session at any time.
-Sign in once with `/mcp auth insignall`.
+Sign in once with your e-mail when the CLI asks.
