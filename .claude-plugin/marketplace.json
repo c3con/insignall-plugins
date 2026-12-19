@@ -1,6 +1,6 @@
 {
   "name": "insignall",
-  "description": "The Insignall plugin: an AI agent uses a computer that runs Insignall, with the owner's permission.",
+  "description": "The Insignall plugin: remote IT support for your own Windows computers, with the consent of the person at the computer.",
   "owner": {
     "name": "Insignall",
     "url": "https://insignall.com"
@@ -9,12 +9,12 @@
     {
       "name": "insignall",
       "source": "./",
-      "description": "Use any computer that runs Insignall: terminal, files and system status.",
+      "description": "Remote IT support for your own Windows computers in Insignall: status, files, named fixes and commands, each run only after the person at the computer allows it.",
       "category": "productivity",
       "tags": [
-        "remote",
-        "computer",
-        "support"
+        "remote-support",
+        "windows",
+        "it-support"
       ]
     }
   ]
